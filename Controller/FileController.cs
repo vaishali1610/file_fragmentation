@@ -23,6 +23,8 @@ namespace FileFragmentation.Controller
 
             string charCount = fileView.GetCharCount();
             fileHandler.SplitFiles(int.Parse(charCount));
+            string outputFilename = fileView.GetOutputFileName();
+            fileHandler.DefragmentFiles(outputFilename);
         }
     }
 }

@@ -19,5 +19,10 @@ namespace FileFragmentation.View
             Console.WriteLine("Enter the number of characters you will need in a file");
             return Console.ReadLine();
         }
+        public string GetOutputFileName()
+        {
+            Console.WriteLine("Enter output file name");
+            return Console.ReadLine();
+        }
     }
 }
