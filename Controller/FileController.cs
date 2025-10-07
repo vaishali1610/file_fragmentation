@@ -21,6 +21,8 @@ namespace FileFragmentation.Controller
             string paragraph = fileView.GetParagraph();
             fileHandler.AppendParagraph(paragraph);
 
+            string charCount = fileView.GetCharCount();
+            fileHandler.SplitFiles(int.Parse(charCount));
         }
     }
 }

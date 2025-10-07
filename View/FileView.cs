@@ -6,7 +6,7 @@ namespace FileFragmentation.View
     {
         public string GetFileName()
         {
-            Console.Write("Enter the file name (with .txt extension): ");
+            Console.Write("Enter the file name (like input.txt): ");
             return Console.ReadLine();
         }
 
@@ -15,7 +15,7 @@ namespace FileFragmentation.View
             Console.WriteLine("Enter the paragraph you want to save:");
             return Console.ReadLine();
         }
-        public int GetCharCount(){
+        public string GetCharCount(){
             Console.WriteLine("Enter the number of characters you will need in a file");
             return Console.ReadLine();
         }
